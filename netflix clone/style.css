@@ -1,0 +1,491 @@
+/* Global Reset */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Proza+Libre:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500;1,600;1,700;1,800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Styling for the Body */
+body {
+    background-color: black;
+    font-family: Arial, sans-serif;
+    height: 200vh;
+    /* Optional: Use a clean font */
+}
+
+/* Header Styling */
+header {
+    position: relative;
+    width: 100vw;
+   min-height: 90vh;
+    /* Adjust to desired height */
+    overflow: hidden;
+    /* Prevent content from spilling */
+    color: white;
+    /* Makes text readable */
+    border-bottom: 4px solid red;
+    box-shadow: 0px 09px 20px 1px indigo;
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+}
+
+/* Background with Pseudo-Element */
+.background {
+    position: relative;
+    width: 100%;
+    height: 90vh;
+    overflow: hidden; /* Prevent unexpected overflow */
+}
+
+.background::before {
+    content: '';
+    position: absolute;
+    top: 0px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url('assets/netflix_bg.jpg');
+    background-size: cover; /* Ensures the image covers the container */
+    background-position: center; /* Keeps the image centered */
+    background-repeat: no-repeat; /* Avoid image tiling */
+    filter: blur(10px) brightness(0.5); /* Keeps desired effects */
+    z-index: -1; /* Keeps it behind the content */
+}
+
+
+/* Navigation Styling */
+nav {
+    width: 80vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.logo img {
+    width: 200px;
+    filter: brightness(1.3);
+}
+
+.sign_up button {
+    background-color: red;
+    color: white;
+
+    height: 35px;
+    padding: 8px 30px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bolder;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    /* position: relative;
+    bottom: 6px;
+    right: 90px; */
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    left: 100%;
+
+}
+
+.sign_up button:hover {
+    background-color: darkred;
+    transition: all o.3s ease-in-out;
+}
+
+/* Text Section Styling */
+.text {
+    text-align: center;
+    margin-top: 100px;
+    z-index: 1;
+    /* Ensure it stays above the background */
+    position: relative;
+    padding: 20px 0;
+}
+
+.box {
+    width: 32vw;
+    margin: auto;
+    z-index: 2;
+}
+
+.text h1 {
+    font-size: 2.7rem;
+    margin-bottom: 10px;
+    font-weight: 900;
+    text-shadow: 0px 0px 1px white;
+}
+
+.text h2 {
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    font-family: serif;
+
+}
+
+.h2 {
+    padding-bottom: 15px;
+}
+
+/* Input Section Styling */
+.input {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+    z-index: 1;
+    /* Ensure input stays above background */
+    position: relative;
+}
+
+.get_email input {
+    padding: 10px;
+    font-size: 1rem;
+    width: 350px;
+    border: none;
+    border-radius: 5px;
+    background-color: black;
+    padding: 12px 20px;
+
+}
+
+.get_email input placeholder {
+    color: grey;
+
+}
+
+.started {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.started button {
+    padding: 10px 20px;
+    font-size: 1rem;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 650;
+}
+
+.started button:hover {
+    background-color: darkred;
+    transition: all o.3s ease-in-out;
+}
+
+.started button img {
+    margin-left: 10px;
+    width: 12px;
+    position: relative;
+    top: 2px;
+
+}
+
+.new_box {
+
+    margin: 15px;
+
+}
+
+.trending {
+
+    color: white;
+    padding: 10px;
+    font-size: 1.4em;
+    font-family: "Noto Sans", sans-serif;
+
+}
+
+.movie {
+    width: 80vw;
+    background-color: white;
+
+    margin: auto;
+    margin-top: 15px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    column-gap: 8px;
+    background-color: black;
+    /* position: relative; */
+    
+
+
+}
+
+.movie1 {
+    background-image: url(movies/1.cHJkLWVtcy1hc3NldHMvdHZzZXJpZXMvUlRUVjEwMTIyOTcud2VicA==);
+    height: 35vh;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: black;
+    background-position: right;
+    font-size: 80px;
+    /* text-shadow: 0px 0px 10px white; */
+    position: relative;
+
+
+
+}
+
+.movie2 {
+    background-image: url(movies/2.jpg);
+    height: 35vh;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: black;
+    background-position: right;
+    font-size: 80px;
+    /* text-shadow: 0px 0px 10px white; */
+    position: relative;
+
+}
+
+.movie3 {
+    background-image: url(movies/3.avif);
+    height: 35vh;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: black;
+    background-position: right;
+    font-size: 80px;
+    /* text-shadow: 0px 0px 10px white; */
+    position: relative;
+
+}
+
+.movie4 {
+    background-image: url(movies/4.jpg);
+    height: 35vh;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: black;
+    background-position: right;
+    font-size: 80px;
+    /* text-shadow: 0px 0px 10px white; */
+    position: relative;
+}
+
+.movie5 {
+    background-image: url(movies/5.jpg);
+    height: 35vh;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: black;
+    background-position: right;
+    font-size: 80px;
+    /* text-shadow: 0px 0px 10px white; */
+    position: relative;
+}
+
+.num {
+    /* position: relative;
+    bottom: 10vh; */
+    position: absolute;
+    font-size: larger;
+    
+    top: 69%;
+    left: 15%;
+   
+    
+    -webkit-text-stroke: 2px white;
+}
+
+
+.more {
+    width: 80vw;
+    margin: auto;
+    margin-top: 80px;
+}
+
+.reason {
+    color: white;
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+.flex {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.one {
+    padding: 9px;
+    /* height: 30vh; */
+    width: 20vw;
+    /* width: 20vw; */
+    background: linear-gradient(135deg, navy, black, rgb(139, 3, 78));
+    color: white;
+    margin: 10px;
+    border-radius: 15px;
+    box-sizing: border-box;
+
+
+}
+
+.one h1 {
+    font-size: 1.5rem;
+}
+
+.one h2 {
+    margin-top: 38px;
+    font-size: 16px;
+    font-weight: 400;
+    flex-direction: column;
+}
+.faq{
+    width: 80vw;
+    margin: auto;
+    margin-top: 5vh;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.faq h1{
+    color: white;
+    font-size: 1.3rem;
+    margin-bottom: 1vh;
+}
+.q{
+    display: flex;
+    color: white;
+    background-color: rgb(54, 53, 53);
+    border: 4px solid black;
+    margin: 5px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    padding-right: 20px;
+    font-size: 1.3rem;
+    
+}
+.subscription{
+    margin-top: 5vh;
+}
+.subscription .h1{
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+.subscription .get_email input {
+    padding: 10px;
+    font-size: 1rem;
+    width: 30vw;
+    border: none;
+    border-radius: 5px;
+    background-color: rgb(32, 32, 32);
+    padding: 12px 20px;
+
+}
+
+.get_email input placeholder {
+    color: rgb(218, 215, 215);
+
+}
+footer{
+    text-decoration: underline;
+    
+    color: rgb(145, 145, 145);
+    margin: auto;
+    margin-top:30px ;
+    width: 85vw;
+    height: 40vh;
+}
+.options{
+    display: grid;
+    margin-top: 20px;
+    grid-template-columns: repeat(4,1fr);
+    row-gap: 15px;
+}
+footer button {
+    margin-top: 30px;
+    background-color: black;
+    padding: 5px 7px;
+    color: white;
+    border: 1px solid white;
+    
+}
+@media (max-width: 768px) {
+    header {
+        height: 70vh; /* Reduce header height */
+    }
+
+    nav {
+        width: 90%; /* Increase navigation width */
+        flex-direction: column; /* Stack logo and button */
+        align-items: center;
+        gap: 10px; /* Space between items */
+    }
+
+    .logo img {
+        width: 150px; /* Reduce logo size */
+    }
+
+    .sign_up button {
+        font-size: 14px; /* Adjust button font size */
+        padding: 5px 20px; /* Adjust button padding */
+    }
+
+    .text h1 {
+        font-size: 2rem; /* Smaller font size */
+    }
+
+    .text h2 {
+        font-size: 1rem; /* Adjust subheading size */
+    }
+}
+
+/* For Small Screens (Phones, max-width: 480px) */
+@media (max-width: 480px) {
+    header {
+        height: 60vh; /* Further reduce header height */
+    }
+
+    nav {
+        width: 100%; /* Full-width navigation */
+        padding: 10px; /* Reduce padding */
+    }
+
+    .logo img {
+        width: 120px; /* Shrink logo */
+    }
+
+    .sign_up button {
+        font-size: 12px; /* Smaller button font size */
+        padding: 4px 15px;
+    }
+
+    .text {
+        margin-top: 50px; /* Adjust text spacing */
+        padding: 10px; /* Add padding around text */
+    }
+
+    .text h1 {
+        font-size: 1.8rem; /* Reduce heading size */
+    }
+
+    .text h2 {
+        font-size: 0.9rem; /* Smaller subheading size */
+    }
+
+    .input {
+        flex-direction: column; /* Stack input and button */
+        gap: 5px; /* Reduce space between elements */
+    }
+
+    .get_email input {
+        width: 90%; /* Full-width input */
+    }
+
+    .started button {
+        width: 90%; /* Full-width button */
+    }
+}
